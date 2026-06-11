@@ -2,21 +2,23 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "VegaMovies - Download Latest Bollywood, Hollywood & South Indian Movies in HD | Free Movie Download Site 2026",
-  description: "VegaMovies is the best free movie download site for Bollywood, Hollywood, South Indian movies, and web series in HD quality. Download 480p, 720p, 1080p, 4K movies with dual audio and Hindi dubbed options. No registration required.",
+  title: "Vegamovies | Download Bollywood And South Indian Hindi Dubbed Movies For Free , 9xmovies, Katmoviehd, Filmyzilla",
+  description: "Vegamovies - Download Bollywood, Hollywood, and South Indian Hindi Dubbed Movies for free. Get 480p, 720p, 1080p, 4K movies with dual audio. Also find 9xmovies, Katmoviehd, Filmyzilla content.",
   keywords: [
     "vegamovies",
     "vegamovies download",
-    "vegamovies movies",
-    "vegamovies 2026",
     "vegamovies nl",
+    "vegamovies 2026",
     "vegamovies official",
+    "9xmovies",
+    "katmoviehd",
+    "filmyzilla",
     "bollywood movies download",
     "hollywood movies download",
     "south indian movies",
+    "hindi dubbed movies",
     "tamil movies download",
     "telugu movies download",
-    "hindi dubbed movies",
     "dual audio movies",
     "web series download",
     "netflix series download",
@@ -33,7 +35,7 @@ export const metadata: Metadata = {
     "hd movies download",
     "movie download site",
   ],
-  authors: [{ name: "VegaMovies Team", url: "https://vegamovies.nz" }],
+  authors: [{ name: "VegaMovies Team", url: "https://vegamovies.mq" }],
   creator: "VegaMovies",
   publisher: "VegaMovies",
   formatDetection: {
@@ -41,30 +43,30 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://vegamovies.nz"),
+  metadataBase: new URL("https://vegamoviesnl.info"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://vegamovies.nz",
-    siteName: "VegaMovies",
-    title: "VegaMovies - Free Movie Download Site | Bollywood, Hollywood, South Indian Movies",
-    description: "Download latest Bollywood, Hollywood, and South Indian movies in HD quality. Free movie downloads in 480p, 720p, 1080p, 4K with Hindi dubbed and dual audio options.",
+    url: "https://vegamoviesnl.info",
+    siteName: "Vegamovies",
+    title: "Vegamovies | Download Bollywood And South Indian Hindi Dubbed Movies For Free",
+    description: "Download Bollywood, Hollywood, and South Indian Hindi Dubbed movies for free. 480p, 720p, 1080p, 4K with dual audio. 9xmovies, Katmoviehd, Filmyzilla alternative.",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "VegaMovies - Free Movie Download Site",
+        alt: "Vegamovies - Free Movie Download Site",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "VegaMovies - Free Movie Download Site | Bollywood, Hollywood Movies",
-    description: "Download latest movies in HD quality for free. Bollywood, Hollywood, South Indian movies, web series with dual audio.",
+    title: "Vegamovies | Download Bollywood And South Indian Hindi Dubbed Movies For Free",
+    description: "Download latest movies in HD quality for free. Bollywood, Hollywood, South Indian Hindi Dubbed movies, web series with dual audio.",
     images: ["/twitter-image.jpg"],
     creator: "@vegamovies",
   },
@@ -81,7 +83,7 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    google: "your-google-verification-code",
+    google: "G-356X8QV7ET",
     yandex: "your-yandex-verification-code",
     other: {
       "msvalidate.01": "your-bing-verification-code",
@@ -99,12 +101,29 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link rel="canonical" href="https://vegamovies.nz" />
+        {/* Google Analytics */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-356X8QV7ET"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-356X8QV7ET');
+            `,
+          }}
+        />
+        
+        <link rel="canonical" href="https://vegamoviesnl.info" />
+        <link rel="alternate" type="application/rss+xml" title="Vegamovies RSS Feed" href="https://vegamoviesnl.info/rss.xml" />
         <meta name="theme-color" content="#10b981" />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-        <meta name="apple-mobile-web-app-title" content="VegaMovies" />
+        <meta name="apple-mobile-web-app-title" content="Vegamovies" />
         
         {/* Structured Data - Organization */}
         <script
@@ -113,10 +132,10 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              "name": "VegaMovies",
-              "url": "https://vegamovies.nz",
-              "logo": "https://vegamovies.nz/logo.png",
-              "description": "Free movie download site for Bollywood, Hollywood, and South Indian movies",
+              "name": "Vegamovies",
+              "url": "https://vegamoviesnl.info",
+              "logo": "https://vegamoviesnl.info/logo.png",
+              "description": "Free movie download site for Bollywood, Hollywood, and South Indian Hindi Dubbed movies",
               "sameAs": [
                 "https://twitter.com/vegamovies",
                 "https://facebook.com/vegamovies",
@@ -133,12 +152,12 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              "name": "VegaMovies",
-              "url": "https://vegamovies.nz",
-              "description": "Download latest Bollywood, Hollywood, and South Indian movies in HD quality",
+              "name": "Vegamovies",
+              "url": "https://vegamoviesnl.info",
+              "description": "Download latest Bollywood, Hollywood, and South Indian Hindi Dubbed movies in HD quality",
               "potentialAction": {
                 "@type": "SearchAction",
-                "target": "https://vegamovies.nz/search?q={search_term_string}",
+                "target": "https://vegamoviesnl.info/search?q={search_term_string}",
                 "query-input": "required name=search_term_string",
               },
             }),
@@ -152,18 +171,18 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Article",
-              "headline": "VegaMovies: The Best Free Site for Movie Lovers",
-              "description": "Comprehensive guide to VegaMovies - Download Bollywood, Hollywood, and South Indian movies in HD quality",
+              "headline": "Vegamovies: The Best Free Site for Movie Lovers",
+              "description": "Comprehensive guide to Vegamovies - Download Bollywood, Hollywood, and South Indian Hindi Dubbed movies in HD quality",
               "author": {
                 "@type": "Organization",
-                "name": "VegaMovies Team",
+                "name": "Vegamovies Team",
               },
               "publisher": {
                 "@type": "Organization",
-                "name": "VegaMovies",
+                "name": "Vegamovies",
                 "logo": {
                   "@type": "ImageObject",
-                  "url": "https://vegamovies.nz/logo.png",
+                  "url": "https://vegamoviesnl.info/logo.png",
                 },
               },
               "datePublished": "2026-01-01",
@@ -184,7 +203,7 @@ export default function RootLayout({
                   "@type": "ListItem",
                   "position": 1,
                   "name": "Home",
-                  "item": "https://vegamovies.nz",
+                  "item": "https://vegamoviesnl.info",
                 },
               ],
             }),
